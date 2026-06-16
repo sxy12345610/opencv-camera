@@ -1,0 +1,41 @@
+# Compiled object files
+*.o
+*.obj
+
+# Executables
+camera
+camera.exe
+*.exe
+
+# Build directories
+build/
+bin/
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+
+# OpenCV configuration
+*.cmake
+
+# IDE files
+.vscode/
+.vs/
+*.swp
+*.swo
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Images and videos (optional)
+images/*.jpg
+images/*.png
+images/*.jpeg
+videos/*.mp4
+videos/*.avi
